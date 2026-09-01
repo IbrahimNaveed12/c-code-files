@@ -1,19 +1,19 @@
-# Executables
+# Compiled C output
 *.exe
 *.out
 *.o
 *.obj
 
-# Compiled C artifacts
-*.bin
-
-# IDE/editor files
+# Editor and OS files
 .vscode/
 .DS_Store
 
-# Temporary files
+# Temporary and log files
 *.tmp
 *.temp
-
-# Logs
 *.log
+temp/
+logs/
+
+# Optional build artifacts
+*.bin
