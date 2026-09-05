@@ -24,6 +24,7 @@ Numbers from 3 to 7:
 ## Key concept
 
 This exercise helps practice:
+
 - user input with `scanf()`
 - validation with `do-while` loops
 - repeating actions with `for` loops
